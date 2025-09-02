@@ -6,7 +6,6 @@ import CompletedTasks from './pages/CompletedTasks';
 import './App.css';
 
 function App() {
-
   return (
     <div className="App">
       <Layout>
